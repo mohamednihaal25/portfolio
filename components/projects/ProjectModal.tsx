@@ -94,10 +94,10 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               aria-hidden="true"
             >
               {/* Actual screenshot if available */}
-              {project.thumbnail && (
-                <Image
-                  src={project.thumbnail}
-                  alt={`${project.title} screenshot`}
+              {project.image && (
+  <Image
+    src={project.image}
+    alt={`${project.title} screenshot`}
                   fill
                   className="object-cover object-top"
                 />

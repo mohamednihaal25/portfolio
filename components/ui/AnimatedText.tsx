@@ -10,7 +10,7 @@ interface AnimatedSectionProps {
   variants?: Variants;
   delay?:    number;
   once?:     boolean;
-  margin?:   string;
+  margin?: `${number}px` | `${number}%`;
 }
 
 const defaultVariants: Variants = {

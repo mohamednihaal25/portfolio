@@ -14,6 +14,7 @@ export interface ProjectData {
   gradient:    string;   // CSS gradient string for placeholder
   accentFrom:  string;   // tailwind text color for accent
   iconEmoji:   string;
+  thumbnail?: string;
   image: string;
 }
 

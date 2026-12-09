@@ -13,7 +13,7 @@ export function About() {
 
   return (
     <Section id="about" alt>
-      <SectionHeading label="About Me" />
+      <SectionHeading label="About Me" textClassName="text-white" />
 
       <motion.div
         ref={ref}

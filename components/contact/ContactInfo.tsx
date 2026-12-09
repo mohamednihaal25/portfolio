@@ -116,16 +116,16 @@ export function ContactInfo() {
         <InfoCard
           icon={FiPhone}
           label="Phone"
-          value="+91 7708101963"
-          href="tel:+917708101963"
+          value="+971 55 809 6965"
+          href="tel:+971558096965"
           iconBg="bg-emerald-50 dark:bg-emerald-950/40"
           iconColor="text-emerald-500"
         />
         <InfoCard
           icon={FiMapPin}
           label="Location"
-          value="Chennai, Tamil Nadu, India"
-          href="https://maps.google.com/?q=Chennai"
+          value="Dubai, UAE"
+          href="https://maps.google.com/?q=Dubai,UAE"
           iconBg="bg-violet-50 dark:bg-violet-950/40"
           iconColor="text-violet-500"
         />

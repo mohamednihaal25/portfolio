@@ -131,13 +131,13 @@ export function Footer() {
                     <FiMail size={14} className="text-brand-500" aria-hidden="true" />
                     mohamednihaal25@gmail.com
                   </a>
-                  <a href="tel:+917708101963" className="flex items-center gap-2.5 text-sm text-neutral-400 transition-colors hover:text-brand-400">
+                  <a href="tel:+971558096965" className="flex items-center gap-2.5 text-sm text-neutral-400 transition-colors hover:text-brand-400">
                     <span className="text-sm" aria-hidden="true">📞</span>
-                    +91 7708101963
+                    +971 55 809 6965
                   </a>
                   <span className="flex items-center gap-2.5 text-sm text-neutral-400">
                     <span className="text-sm" aria-hidden="true">📍</span>
-                    Chennai, Tamil Nadu, India
+                    Dubai, UAE
                   </span>
                 </div>
               </motion.div>

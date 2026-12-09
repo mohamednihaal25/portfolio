@@ -45,7 +45,7 @@ export function AboutSummary() {
           <motion.p
             key={i}
             variants={fadeUp}
-            className="text-base leading-relaxed text-neutral-600 dark:text-neutral-400"
+            className="text-base leading-relaxed text-white"
           >
             {paragraph}
           </motion.p>

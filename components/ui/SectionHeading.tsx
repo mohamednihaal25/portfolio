@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 interface SectionHeadingProps {
   label:      string;
   className?: string;
+  textClassName?: string;
 }
 
 const container: Variants = {
@@ -32,7 +33,7 @@ const barReveal: Variants = {
   },
 };
 
-export function SectionHeading({ label, className }: SectionHeadingProps) {
+export function SectionHeading({ label, className, textClassName }: SectionHeadingProps) {
   const ref      = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-60px" });
 
@@ -48,7 +49,7 @@ export function SectionHeading({ label, className }: SectionHeadingProps) {
       <div className="overflow-hidden">
         <motion.p
           variants={lineReveal}
-          className="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-500"
+          className={cn("text-[10px] font-bold uppercase tracking-[0.2em]", textClassName ?? "text-brand-500")}
         >
           {label}
         </motion.p>

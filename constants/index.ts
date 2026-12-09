@@ -53,7 +53,7 @@ export const ABOUT_CONTENT = {
 "When I'm not coding, I'm improving my problem-solving skills, learning new technologies, and building real-world projects to strengthen my development journey.",
   ],
   facts: [
-    { label: "Location", value: "Chennai, India" },
+    { label: "Location", value: "Dubai, UAE" },
     { label: "Experience", value: "X+ years" },
     { label: "Focus", value: "Frontend & UI Engineering" },
     { label: "Status", value: "Open to opportunities" },
@@ -122,5 +122,5 @@ export const CONTACT_CONTENT: ContactContent = {
   intro:
     "Have a project in mind or just want to say hello? Fill out the form and I'll get back to you within 48 hours.",
   email: "mohamednihaal25@gmail.com",
-  location: "Chennai, Tamil Nadu",
+  location: "Dubai, UAE",
 };
